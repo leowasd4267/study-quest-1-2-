@@ -1,0 +1,17 @@
+{
+  "name": "study-quest-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify dev",
+    "build": "echo Static site ready",
+    "check": "node --check app.js && node --check question-bank.js",
+    "test": "node tests/validate-bank.mjs"
+  },
+  "dependencies": {
+    "@netlify/database": "^1.0.0",
+    "@netlify/functions": "^3.0.0",
+    "openai": "^6.0.0"
+  }
+}
